@@ -31,6 +31,16 @@ C(H+K-1,K)
 
 ---
 
+**最小公倍数と最大値**
+
+ある値B以下のAからスタートして、Dずつ足していく時、個数 mod Bの最大値は  
+g=gcd(B,D)として B-g+(A mod g)となる。  
+また、 (B/g-1)*inv(D/g,B/g)回Dを足したときに達成できる。  
+ここで、inv(X,Y)は、X * inv = 1 mod Yとなる値。  
+
+これを使う問題 : https://atcoder.jp/contests/agc026/tasks/agc026_b
+
+---
 
 # 文字列
 
