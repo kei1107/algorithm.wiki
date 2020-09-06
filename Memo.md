@@ -70,5 +70,16 @@ g=gcd(B,D)として B-g+(A mod g)となる。
 
 # フロー
 
-## 幅１の任意長長方形で埋めるやつ
+## 燃やす埋める
+> https://ei1333.github.io/luzhiled/snippets/memo/project-selection.html  
+> https://www.slideshare.net/shindannin/project-selection-problem  
+> http://yosupo.hatenablog.com/entry/2015/03/31/134336  
+> https://ikatakos.com/pot/programming_algorithm/graph_theory/maximum_flow/burn_bury_problem
+
+### 幅１の任意長長方形で埋めるやつ
 > http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2903
+
+# ゲーム
+
+## grundy数とmex
+> http://yang33-kassa.hatenablog.com/entry/2017/12/21/202812
